@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 set(YEAR_MONTH 2026_11)
-set(FILE_NAME EvaluateReversePolishNotation.cc)
+set(FILE_NAME SearchA2DMatrix.cc)
 
 file(GLOB SRC_FILES "./${YEAR_MONTH}/${FILE_NAME}")
 
@@ -16,5 +16,5 @@ include_directories(${CMAKE_SOURCE_DIR}/common)
 add_subdirectory(common)
 
 add_executable(algorithm ${SRC_FILES}
-               2026_11/EvaluateReversePolishNotation.cc)
+               2026_11/SearchA2DMatrix.cc)
 target_link_libraries(algorithm PUBLIC common)
